@@ -149,7 +149,6 @@ Use the training and prediction scripts available in the project directory to ex
 
 MCA Student | Aspiring AI/ML Engineer
 
-- GitHub: https://github.com/yuvanshankar36
 - LinkedIn: https://www.linkedin.com/in/yuvan-shankar-v-754403296/
 
 ---
